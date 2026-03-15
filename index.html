@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Câu lạc bộ Văn Nghệ</title>
+
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="main.js">
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>CÂU LẠC BỘ VĂN NGHỆ</h1>
+
+<div class="image-slider">
+
+<button class="prev">&#10094;</button>
+
+<img id="slider-img" src="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/629870436_790721650741902_7250010409186877364_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeG9Z8u7ZuVEIoEYEufiKeNo3Vk4MLc5QOLdWTgwtzlA4nTwMac229R76fih16ZjaHGn5svBjg3H1RAYqINOz_bv&_nc_ohc=c-sUDB7fIWgQ7kNvwGx9Gid&_nc_oc=Adnf_3mEKf-V5jKg3MkLk-zmA0en6NZ7C-aRo9dFqYV-1OVsVUV1lHSJWDOsUJRQYtWnWkT36cL9u04-2_sS5iTe&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=xrYe6WOZHhYU7Gjh8_tzWQ&_nc_ss=8&oh=00_AfzCEBIeVhXbb6ZSIl7ea5mQ7lQAryD1NtiNChOSD2UH0w&oe=69BC1969" 
+data-img1="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/629870436_790721650741902_7250010409186877364_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeG9Z8u7ZuVEIoEYEufiKeNo3Vk4MLc5QOLdWTgwtzlA4nTwMac229R76fih16ZjaHGn5svBjg3H1RAYqINOz_bv&_nc_ohc=c-sUDB7fIWgQ7kNvwGx9Gid&_nc_oc=Adnf_3mEKf-V5jKg3MkLk-zmA0en6NZ7C-aRo9dFqYV-1OVsVUV1lHSJWDOsUJRQYtWnWkT36cL9u04-2_sS5iTe&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=xrYe6WOZHhYU7Gjh8_tzWQ&_nc_ss=8&oh=00_AfzCEBIeVhXbb6ZSIl7ea5mQ7lQAryD1NtiNChOSD2UH0w&oe=69BC1969"
+data-img2="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/589931421_727437170403684_6975202894675112415_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeH6ej8Feda3PVKsygmj_3GUCLKYm47ARLEIspibjsBEsbHAFW0AUCk8xdOs4CM288-_-6X3DnKCqkBNRKJyAXdH&_nc_ohc=S_PfP4B0WOYQ7kNvwGE8Q-v&_nc_oc=AdlaarQGmGnrVoQ79eVnkCDPpejYK35paYQZrC-A9AlSfdd6RT2Vf6N99qcKjs2UZmeilYlgwUesLAyleGrZwj--&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=tujomMT_KADuaDKqndMm9w&_nc_ss=8&oh=00_Afz6nRucrfvz1mKvLWkMYMBLRP26PL_dpEAspwAbfgDGpQ&oe=69BC4CEE"
+data-img3="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/542753895_660954880385247_8950327440466994098_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeHQmALytplkl1aAuxUMswh-uQQ6UpvENr25BDpSm8Q2vRHetox_FbehR_lydt2gz79ZHCtbFaex41GLVA82VLHX&_nc_ohc=43tOJJ_FDC0Q7kNvwECmHA_&_nc_oc=AdlxbIiAlh7mOXcv_3-pwj0b3SgJmH2C0EnieW1dw6sdJj8oFG8Ngs2WVev_r7LipC8VfC-kYyEwDORxdCEYW6ss&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=amC85eMazlAloKiMcqQEIA&_nc_ss=8&oh=00_AfxrGArdKpxcOS8VUzrnfYE_miTQHm_0ZcmE86izaR81Rw&oe=69BC30D0"
+data-img4="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/482328224_517609391386464_8632944651156148474_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEz9dnOrp9mzv8vW7Q_2XgDeqrsihCczKl6quyKEJzMqftpjuUZDZCkehy5w6h1mrCW3TgRVshu3215XzvRQGde&_nc_ohc=95ANaY8JqaYQ7kNvwGEb49D&_nc_oc=AdkKh-VnVE7RIZSZXdMPmRQGLoXsnIdW9PBLcee8KItVO-mhCEyERHYHvE7hBsI17ZIDeCWqSSEL7qmIJ-UMispu&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=Tis31u1BlJVbyb5xzLJOzQ&_nc_ss=8&oh=00_Afwsgflpr08LP6s9g-_jkkSdFXFe4atO6VNf36aUlWc6FA&oe=69BC4307"
+data-img5="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/482322662_517609541386449_2474784403294650761_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGZNp-9amYfDPsL9v4Et2K8rJ7cSqo2THCsntxKqjZMcGXst9_LQvN0XONGYhoG_lpdzE1-hfDOGw8mP9ZNUfKI&_nc_ohc=igwzlI71aBcQ7kNvwHUyjtv&_nc_oc=Adk6K_3s_eZjUJ_9NH8RdAPgT42j2RrBv83NUTvITyzm_K_FMCou7c5_5SRXNmUs_-Gq5S8rLhIi4ng59mVY1Op1&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=yGQubsP2sTqr4GNQKkZcrw&_nc_ss=8&oh=00_Afzq9td-r3PyHA_v4StcPUIvA_7hNxSyBXaAOnCuoRtP5Q&oe=69BC2FDC"
+data-img6="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/481905291_516974891449914_8721034205203206108_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=108&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeF9xq1cTdwIhO4vOBwY4D1pE8kgZlJJcBATySBmUklwEHW10dFfBa12wELy8VVUqF4JZSa1ELioXg7jZCfF1ijz&_nc_ohc=bE6WLrvJ2KEQ7kNvwG02lw4&_nc_oc=AdkSSHsbLkOg772bDzxfMNqZA2Mlwj72-YsuNlm4vY9NjQmzO4bWulVYjOZ-4H1Hb3KaO0_VSgKlbWkPyDamSpXe&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=uiP9KJ3g2M7c0gUOJFytBA&_nc_ss=8&oh=00_Afx2rfmI59mC88zrpxNpxoen9s1SYLIZf8P3CkgSiXvEcQ&oe=69BC2B3E" width="550" height="500">
+
+<button class="next">&#10095;</button>
+
+</div>
+<button class="join">Tham gia ngay</button>
+
+</section>
+
+
+<!-- SECTION -->
+
+<section class="content">
+
+<div class="card">
+<h2 class="accordion-title">1.Tên câu lạc bộ🥰🥰</h2>
+<div class="accordion-content"><p>
+Đây là Câu lạc bộ Văn Nghệ của trường. Nơi tập hợp các học sinh yêu thích ca hát, nhảy múa, diễn kịch và các hoạt động nghệ thuật.
+ Là một trong những câu lạc bộ sôi nổi và được nhiều học sinh tham gia.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title"> 2.Mục đích🤩🤩🤩</h2>
+<div class="accordion-content">
+    <p>
+<ul>
+<li>Tạo sân chơi lành mạnh cho học sinh yêu thích nghệ thuật.</li>
+<li>Phát triển năng khiếu và niềm đam mê văn nghệ.</li>
+<li>Giúp học sinh rèn luyện sự tự tin khi đứng trước đám đông.</li>
+<li>Góp phần làm phong phú các hoạt động văn hóa của trường.</li>
+</ul>
+    </p>
+
+</div>
+
+</div>
+
+ 
+<div class="card">
+<h2 class="accordion-title">3. Hoạt động chính😆👌</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Luyện tập ca hát: đơn ca, song ca, tốp ca. </li>
+<li>Luyện tập nhảy, múa hiện đại và múa tập thể.</li>
+<li>Tập diễn kịch, tiểu phẩm vui nhộn hoặc giáo dục.</li>
+<li>Biểu diễn trong lễ khai giảng, 20/11, Tết, tổng kết năm học.</li>
+<li>Giao lưu văn nghệ giữa các lớp và câu lạc bộ.</li>
+<li>Tham gia các hội thi văn nghệ của trường và địa phương.</li>
+<img src="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/482196479_516124851534918_4067351909320598016_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=106&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeGx2cyS0e6e438y5eHkuqlYrga8yzx5iAquBrzLPHmICvFZR0UJcWHIY63MT36a24DrFOpbk0OTdE_2sUAhy3l0&_nc_ohc=AtgYIIkEK-sQ7kNvwHSIIgK&_nc_oc=AdmIouAGtjY0mX9-EsrgeF6aV7QCTAwLhdfJ5ZGf8hvEEF3QSFCe_kflvoFHvkZCyRmyAsBUoY5hslomw1K0cdyY&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=VjUrIcCg38gTEJcHlDtBKg&_nc_ss=8&oh=00_AfzdPCNEIcLuwxDbhHNu8vuBzPzPt2PjFxsbGbs92BlQHg&oe=69BC37EB" width="650" height="600">
+<img src="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/481278630_514474218366648_565737469188811433_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=109&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeEAWvicYoYir4u75oTqhDTkVR3K8juRexhVHcryO5F7GFe4gg5u0b0DXfq2yfnK0hEcRFS7oXXuULHoYAAAkQn9&_nc_ohc=A37QLOzVdKIQ7kNvwHswap6&_nc_oc=AdkzHq9LbfOY3QWL8bss2H2ma4iEhAiUA2ES45HAKb6V-DnbP8LPsBZqGBsl2CmXqv2k2VfwyfTu73MC5ZukU20f&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=MSVFnF4sblgr2A67cZxdYA&_nc_ss=8&oh=00_AfzCO9YlN0_XEFQ4GsESoIIyBcLns0-3CpfNxhLZjIemIQ&oe=69BC5260" width="650" height="600">
+</ul>
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+<h2 class="accordion-title">4. Lợi ích khi tham gia🤑🤑🤑</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Phát triển tài năng và sự tự tin.</li>
+<li>Rèn luyện kỹ năng làm việc nhóm.</li>
+<li>Kết bạn với nhiều bạn có cùng sở thích.</li>
+<li>Tham gia nhiều chương trình và cuộc thi.</li>
+</ul>
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">5. Đối tượng tham gia👩👶👦</h2>
+<div class="accordion-content"><p>
+<ul>
+<li>Tất cả học sinh trong trường.</li>
+<li>Những bạn yêu thích nghệ thuật.</li>
+<li>Những bạn muốn học hỏi và phát triển tài năng.</li>
+</ul>
+<p><img src="https://scontent.fuih1-1.fna.fbcdn.net/v/t39.30808-6/630133111_790722174075183_9149125759855349288_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=7b2446&_nc_eui2=AeH8azHJ7rU_ZdlbPqnh-D61gceb1azaouSBx5vVrNqi5E-0cZrOdu6U-MP3JElEJqoa-HwH0FZSSUjeU9jgWHP3&_nc_ohc=apBMByUB5owQ7kNvwEScZec&_nc_oc=AdmPrU07Z4a4p3ZadQLbUQZ1-qnjQBxtVcJEYLLgEHkwUJMoCuo3FSJe3BCkai4087Da6Aul7aln_gq3XMUjkhcv&_nc_zt=23&_nc_ht=scontent.fuih1-1.fna&_nc_gid=qLEzTuH75_n_Wz2YximgEg&_nc_ss=8&oh=00_AfwayRAcWV4t6VvgsV4UNYB6EX6SYEIwFRyOK2PmqyKvJQ&oe=69BC3F95" alt="Học sinh toàn trường tham gia" height="800" width="1800"></p>
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">6. Thời gian sinh hoạt⏰⏰</h2>
+<div class="accordion-content"><p>
+Sinh hoạt định kỳ mỗi tuần theo lịch của câu lạc bộ.
+</p>
+<p>Tăng cường luyện tập trước các chương trình lớn.</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+<h2 class="accordion-title">7. Lời mời📢📢</h2>
+<div class="accordion-content">
+<p>
+Câu lạc bộ Văn Nghệ luôn chào đón các bạn học sinh tham gia.
+</p>
+<p>Hãy cùng nhau sáng tạo, luyện tập và thể hiện tài năng.
+</p>
+<p>Cùng mang đến nhiều tiết mục đặc sắc cho trường.</p>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<script>
+
+/* hero animation */
+
+gsap.from(".left",{x:-400,opacity:0,duration:1.5})
+gsap.from(".right",{x:400,opacity:0,duration:1.5})
+gsap.from("h1",{y:-200,opacity:0,duration:1})
+
+/* scroll animation */
+
+const cards=document.querySelectorAll(".card")
+
+window.addEventListener("scroll",()=>{
+
+cards.forEach(card=>{
+
+const top=card.getBoundingClientRect().top
+
+if(top<window.innerHeight-100){
+
+gsap.to(card,{
+opacity:1,
+y:0,
+duration:1
+})
+
+}
+
+})
+
+})
+
+
+/* particles */
+
+for(let i=0;i<25;i++){
+
+let p=document.createElement("div")
+
+p.className="particle"
+
+p.style.left=Math.random()*100+"%"
+p.style.top=Math.random()*100+"%"
+
+p.style.animationDuration=(4+Math.random()*4)+"s"
+
+document.body.appendChild(p)
+
+}
+
+</script>
+
+</body>
+</html>
+<script src="main.js"></script>
+
+
+
+
+
+<section class="contact-box">
+
+<h2>Đội ngũ thực hiện</h2>
+
+<div class="contact-item">
+<span class="icon">📘</span>
+<span class="text">Câu lạc bộ Nghệ Thuật trường THPT Võ Lai</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📍</span>
+<span class="text">Nhóm NO.1, Class 12a2</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📦</span>
+<span class="text">Người phụ trách nội dung:  Phú Hào, Khánh Hà, Mỹ Hạnh, Xuân Điểm, Trúc Quỳnh, Thanh Tuyền, Ngọc Sương.
+</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">✉</span>
+<span class="text">nguyenphuhaocc@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<span class="icon">📞</span>
+<span class="text">0379655685</span>
+</div>
+
+</section>
+
+
+
